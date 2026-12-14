@@ -1,0 +1,48 @@
+Return-Path: <bounce-7731@cheap-bulk-mailer.net>
+Received: from mailer01.cheap-bulk-mailer.net (185.220.101.47) by
+ mx.example.com; Mon, 14 Dec 2026 08:12:03 +0000
+Authentication-Results: mx.example.com; spf=fail
+ smtp.mailfrom=cheap-bulk-mailer.net; dkim=none; dmarc=fail
+ header.from=hmrc-gov-refund.com
+From: "HMRC Tax Refunds" <refunds@hmrc-gov-refund.com>
+To: raheem.test@example.com
+Subject: Tax Refund Notification - Action Required
+Date: Mon, 14 Dec 2026 08:12:01 +0000
+Reply-To: hmrc.claims@mail-securebox.com
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1667718277499799328=="
+
+--===============1667718277499799328==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Customer,
+
+You are due a tax refund of =C2=A3612.40. Claim your refund within 24 hours o=
+r it will be cancelled.
+
+https://www.gov.uk/claim-tax-refund
+
+HM Revenue & Customs
+
+--===============1667718277499799328==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body>
+<p>Dear Customer,</p>
+<p>After the last annual calculation of your fiscal activity we have determin=
+ed that you are eligible
+to receive a tax refund of <b>&pound;612.40</b>.</p>
+<p>Claim your refund <b>within 24 hours</b> or it will be cancelled. You will=
+ need to confirm your bank
+details, including your sort code and card number, so the refund can be paid.=
+</p>
+<p><a href=3D"http://185.220.101.47/hmrc/refund.php?id=3D88213">https://www.g=
+ov.uk/claim-tax-refund</a></p>
+<p>HM Revenue &amp; Customs</p>
+</body></html>
+
+--===============1667718277499799328==--

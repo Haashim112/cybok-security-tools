@@ -1,0 +1,31 @@
+Received:
+ from [102.89.44.12] by mx.example.com; Thu, 10 Dec 2026 15:22:51 +0000
+Authentication-Results: mx.example.com; spf=none; dkim=none; dmarc=none
+From: "Accounts Department" <accounts@northern-supplies-ltd.co.uk>
+To: raheem.test@example.com
+Subject: Overdue invoice INV-20931
+Date: Thu, 10 Dec 2026 15:22:50 +0000
+Reply-To: payments.nsl@outlook-mailbox.org
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4414966403453729802=="
+
+--===============4414966403453729802==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi,
+
+Please see the attached overdue invoice. Payment is needed immediately.
+
+Regards
+Accounts
+
+--===============4414966403453729802==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_INV-20931.pdf.exe"
+MIME-Version: 1.0
+
+aGFybWxlc3MgcGxhY2Vob2xkZXI=
+
+--===============4414966403453729802==--
